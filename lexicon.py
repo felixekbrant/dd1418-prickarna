@@ -19,9 +19,26 @@ from common import read_sentences, save, strip
 
 
 def build_lexicon(sentences):
-    """Bygger lexikonet från meningar med prickar. Returnerar dict[str, Counter]."""
-    # TODO
-    raise NotImplementedError
+    """
+    Bygger kandidatlexikonet från träningsdatan.
+
+    Indata:  en lista av meningar med prickar, t.ex. [["jag", "har", "en", "hund"], ...]
+    Utdata:  en dict där nyckeln är ett ord utan prickar och värdet en Counter som räknar
+             hur ofta varje form med prickar förekommit, t.ex.
+             {"har": Counter({"har": 41230, "här": 9870, "hår": 112}), ...}
+    """
+    # En dict vars värden är Counters. 
+    lexicon = defaultdict(Counter)
+
+    for sentence in sentences:
+        for word in sentence:
+            # Ta bort prickarna för att få nyckeln
+            key = strip(word)
+            # Räkna en förekomst av originalformen under den nyckeln
+            lexicon[key][word] += 1
+
+    # Gör om till vanlig dict så att uppslag på okända ord inte skapar tomma poster
+    return dict(lexicon)
 
 
 def candidates(lexicon, stripped_token):
