@@ -27,7 +27,7 @@ def build_lexicon(sentences):
              hur ofta varje form med prickar förekommit, t.ex.
              {"har": Counter({"har": 41230, "här": 9870, "hår": 112}), ...}
     """
-    # En dict vars värden är Counters. 
+    # En dict vars värden är Counters
     lexicon = defaultdict(Counter)
 
     for sentence in sentences:
