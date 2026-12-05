@@ -1,23 +1,500 @@
-jag har en hund som heter max .
-han har bott här i tio år .
-kom hit och sätt dig här .
-hon har långt hår och blå ögon .
-det är för sent att gå ut nu .
-för länge sedan bodde vi på landet .
-vi var här för att äta .
-det är inte så lätt att förstå .
-jag tänker på dig varje dag .
-när kommer du hem ?
-där borta står en gammal ek .
-han for till stan för att köpa mjölk .
-vi måste gå nu , det är sent .
-är du säker på att det är här ?
-året var tvåtusentjugo när vi flyttade .
-hon har klippt sitt hår kort .
-här är boken du lånade .
-jag har inte varit där på länge .
-jag har varit här förut .
-det är för kallt för att bada .
-hon har rött hår .
-när kommer bussen ?
-vi bor på landet .
+antalet graddagar under ett år är summan av dygnsmedeltemperaturernas avvikelser från en referenstemperatur .
+graddagar används bland annat till att fortlöpande skapa en rättvis bedömning av hur effektivt en byggnad värms upp av sitt värmesystem , då energiåtgången för att värma upp ett hus starkt korrelerar till utomhustemperaturen .
+måttet graddagar används också i samband med växtodling , för att bedöma möjligheten att odla växter på olika platser , alltefter den temperatur som krävs för blomning , fruktsättning och så vidare .
+graddagar används även vid energiuppföljningar mm .
+vid energiberäkningar är det bekvämare att använda enheten gradtimmar som erhålls genom att multiplicerar graddagtalet med 24 .
+under till exempel sommarmånaderna maj - juli som har tröskelvärdet 10 ° c ger dygn med dygnsmedeltemperaturen + 10 ° c ett bidrag om 7 graddagar medan dygn med medeltemperatur + 11 ° c ej ger något bidrag alls .
+denna metod användes av smhi fram till 2014 , men är nu förlegad .
+i odlingssammanhang syftar måttet graddagar till att mäta hur mycket temperaturen överstiger ett referensvärde .
+detta referensvärde skall motsvara den temperatur under vilken aktuell växt " vilar " .
+för exempelvis vinrankan ( europeisk vinranka , vitis vinifera ) brukar denna temperatur anges till + 10 ° c , och ett krav på minst 1 000 graddagar brukar anges som ett riktvärde .
+i energi - och byggnadstekniska sammanhang syftar måttet graddagar till att mäta hur mycket temperaturen ligger under ett referensvärde .
+smhi : s graddagar används allmänt till beräkningar och uppföljning av energianvändningen i hus .
+graddagtalet avspeglar då vad husets värmesystem behöver klara för att värma huset till referenstemperaturen , och resterande värmeenergi för att uppnå ett behagligt inomhusklimat , exempelvis 20 grader , kommer då från människor , apparater och olika typer av instrålning .
+smhi : s graddagtal är vanligen noll för tre av sommarmånaderna vilket innebär svårigheter i och med att hänsyn ej tas till att en del värme används för beredning av tappvarmvatten mm även under denna tid .
+energiuppföljningar kräver därför en bättre klimatkorrigering vilket erhålls om graddagsmetoden modifieras .
+fastighetsägare och flera stora fjärrvärmebolag använder därför en betydligt enklare graddagsmetod utan tröskelvärde men i stället 20 ° c som referenstemperatur .
+skillnaden i graddagtal mellan de två metoderna avspeglar ganska väl den energimängd som svarar emot tappvarmvattenförbrukning och förluster .
+alla hus är individuella med avseende på solkänslighet , från vilken temperatur värmebehovet sätter in mm .
+något graddagtal som rätt klarar att klimatkorrigera förbrukningen för alla hus existerar därför inte .
+för noggrannare bestämningar av normalårsförbrukngingen ur givet förbrukningsdata använder man därför istället korrigering med byggnadsspecifika energiindex .
+för att ett begrepp som graddagar ska bli meningsfullt måste det finnas ett jämförelsetal som inte förändras över tiden .
+detta kallas för normalårets graddagar , och utgörs vanligen av medelvärdet för graddagar över ett spann av år som ligger någonstans tillbaka i tiden .
+för jämförelse mellan olika år i en förbrukningshistorik är valet av normalår oväsentligt .
+för energideklarationer och energiberäkningar krävs dock ett fastställt normalår med för varje ort bestämt antal graddagar eller gradtimmar , tidigare 1931 - 1960 men nu vanligen 1960 - 1990 .
+även andra normalår förekommer .
+exempelvis använder boverket i samband med energideklarationer normalåret 1975 - 2004 .
+ett vanligt år har i södra sverige ca 3 000 graddagar beroende på var man befinner sig .
+ett normalår i sverige innehåller vanligen mellan 3 100 och 4 000 graddagar men graddagtalet varierar kraftigt med det lokala klimatet på orten och även mellan olika år , exempelvis har i malmö förekommit milda år med endast 2 200 graddagar medan det i kiruna under kalla år uppmätts hela 6 600 graddagar .
+uppvärmningsbehovet uttryckt i graddagar eller gradtimme på en viss ort är för en viss byggnad endast beroende av genomsnittlig innetemperatur .
+energiförbrukningen i kwh kan sedan beräknas ur produkten av gradtimtalet och effektbehovet uttryckt i enheten kw / c , det senare till viss del byggnadstekniskt betingat och således konstant om inte huset byggs om eller tilläggsisoleras .
+till viss del är det dock även installationstekniskt betingat och således möjligt att påverka i ganska hög grad , exempelvis via ändrade läckage och ventilationsluftsflöden , återvinningsverkningsgrad hos ventilationssystemet , ändrade driftstider etc .
+energiuppföljning med graddagar är enkelt .
+om exempelvis under en månad med 450 graddagar har använts 44 100 kwh värme så var den specifika förbrukningen 98 kwh per graddag den månaden .
+på detta sätt kan sedan jämförelser göras månad för månad och även normalårets förbrukning beräknas genom multiplikation med graddagtalet för orten .
+bondstorps kyrka är en kyrkobyggnad i bondstorp i vaggeryds kommun .
+den är församlingskyrka i byarum - bondstorps församling i växjö stift .
+när det gäller den nuvarande kyrkans föregångare finns inte mycket uppgifter .
+den första kyrkan var möjligen uppförd under 1200 - talet om man utgår från de medeltida inventarier från denna tid som finns bevarade .
+om det var denna eller en senare byggd kyrka som enligt anteckningar i östbo dombok från 1693 var så pass bristfällig att den måste rivas och en ny byggas är ovisst .
+den nya kyrkan uppfördes i liggande timmer 1694 – 1695 .
+klockstapeln flyttades 1766 från sin plats på kyrkogården och fogades till kyrkans västra gavel och blev klocktorn .
+vid renoveringen 1889 – 1891 togs spånbeklädnaden bort och väggarna vitrappades .
+1953 – 1954 genomfördes en stor genomgripande restaurering som gav kyrkan det utseende den har i dag .
+i stort sett byggdes den om från grunden , men med den ursprungliga byggnadskroppen bevarad .
+kyrkan består i dag av ett rektangulärt långhus med ett avslutande tresidigt kor i öster och sakristia vid norra långväggen nära koret .
+tornet i väster består av ett brett vapenhus med huvudingång , följt av en åttasidig torndel för klockorna som avslutas med en brant pyramidformad huv krönt av ett kors .
+kyrkan återfick vid restaureringen sin spånklädsel och rödfärgades , medan samtliga tak och tornhuv tjärades .
+dopfunten av okänd mästare är daterad till 1200 - talet .
+triumfkrucifixet från 1200 - talet har sin plats på korväggen över altaret .
+altarringen består av svarvade balusterdockor .
+predikstolen med ljudtak är utförd i rokokoinspirerad stil .
+över dopaltaret finns en strålsol .
+sluten bänkinredning .
+orgelläktaren är prydd med apostlabilder , troligen från kyrkans byggnadstid .
+kyrkan fick sin första orgel 1865 av johannes andersson i långaryd med 5 stämmor .
+( länken til johannes anderssons livshistoria stämmer dåligt med denna notis över en klockare j .
+andersson i bondstorp som just tillverkade en 5 - stämmig orgel som blev inköpt av församlingen .
+något han funderat på 1858 då han blivit klockare där och som skulle underlätta hans sångundervisning med ett instrument i kyrkan .
+blev inköpt av församlingen för 300 rdr där han själv förlorade 300 rdr på det hela men tyckte det var värt det .
+) .
+1907 bygger e .
+a .
+setterquist & son , örebro en orgel med 6 stämmor .
+den nuvarande orgeln omfattande elva stämmor är byggd 1954 av frederiksborgs orgelbyggeri i hillerød , danmark .
+orgeln är mekanisk .
+oxie kontrakt var ett kontrakt i lunds stift inom svenska kyrkan .
+kontraktet upphörde 31 december 1961 .
+playstation portable slim & lite är en spelkonsol från sony computer entertainment .
+det är en uppdaterad version av playstation portable ( psp ) , som är tunnare och lättare .
+modellbeteckningen är psp - 2000 , och tillägget " slim & lite " används inte på vissa marknader .
+den släpptes 30 augusti 2007 i hongkong , 5 september 2007 i europa och 6 september 2007 i nordamerika .
+den nya konsolen var 33 % lättare ( vikten reducerades från 280 till 189 gram ) och 19 % tunnare än ursprungsmodellen .
+tillsammans med färgen svart pianolack som var originalfärgen på den första psp : n , fanns slim & portable även i " ice silver " .
+ett specialpaket kallat " star wars edition vanilla white " gjorde också tillgängligt , med en bild av darth vader tryckt på baksidan av enheten och spelet star wars : battlefront renegade squadron inkluderat i paketet .
+i oktober 2008 kom en förbättrad version av playstation portable slim & lite med beteckningen psp - 3000 .
+rykten om att sony skulle släppa en ny variant av deras bärbara spelkonsol playstation portable fanns på internet sedan mars 2006 .
+bland annat så har dessa rykten sagt att den nya konsolen skulle ha två analoga styrspakar , vilket inte blev fallet för den nya modellen .
+den nya varianten av playstation portable tillkännagjordes inför allmänheten under presskonferensen vid electronic media & business summit ( e3 ) 2007 .
+sony släppte information om lanseringen av den nya versionen av playstation portable som skulle komma i september 2007 .
+diverse förändringar i hårdvaran gjordes i psp - 2000 .
+bland annat innebar detta kortare laddningstider , förbättrad batteritid och en videoutgång , så att både spel och filmer kan spelas på en extern bildskärm .
+sony har flyttat wi - fi - strömbrytaren till ovansidan av konsolen ( för att förhindra den från att slås av / på under spel ) och umd - släden har fått en ny mekanism .
+den trådlösa ir - anslutning som finns på den tidigare versionen av spelkonsolen har numera tagits bort , då den inte har något officiellt användningsområde .
+detta beror troligtvis på att sony hade planer på att använda den före lanseringen av psp , men att detta senare ändrades .
+versionen hade 64 mb ram , istället för det tidigare 32 mb , för förbättrade spelprestanda och speldelning och troligtvis också laddningstiderna .
+kortare laddningstider genom att lagra umd - data i temporära minnen .
+nytt batteri och en lägre energiförbrukning hos konsolen och batteriladdning genom usb - anslutning .
+det gamla batteriet med högre kapacitet kommer fortfarande att passa , men batteriluckan kommer att behöva bytas ut , då det gamla batteriet är större .
+en video - ut - anslutning för att kunna visa material på en extern bildskärm .
+wifi - strömställaren har flyttats till ovansidan av konsolen .
+ny design på umd - läsaren kommer att finnas på den nya konsolen .
+irda - porten har tagits bort , då den inte användes officiellt på den gamla konsolen .
+högtalarna har hamnat på framsidan av psp : n , nära toppen av skärmen , på grund av att många användare av misstag höll för högtalarna med händerna när de höll i konsolen .
+ett nytt sätt att mata in minneskort används .
+sony har lagt till en tv - utfunktion till den nya spelkonsolen .
+adaptern som omvandlar högtalarkontakten till tv - ut kommer att säljas separat ( priset på denna adapter har inte tillkännagjorts än ) .
+konsolen kan skicka signalen som både 4 : 3 - och 16 : 9 - format och erbjuder också möjligheten att använda skärmsläckare .
+tv - ut kan användas till alla funktioner på psp såsom spel , video , bildvisning och så vidare .
+priset på den nya konsolen sattes till 169 , 99 dollar för baspaketet core pack och till 199 , 99 dollar för de utökade paketen .
+den gamla konsolen kommer att behålla sitt gamla pris tills att dess att den sålts slut .
+produktionen av de gamla konsolerna har redan stoppats och dessa kommer redan att ha slutsålts vid den nya lanseringen enligt sony .
+konsolens systemprogramvara uppdateras med jämna mellanrum för att förbättra stabilitet , funktionalitet etc .
+direktnedladdning till psp : n över wi - fi .
+detta görs genom att välja " settings " , " network update " från xmb .
+nedladdning av uppdateringsfil till pc , som sedan förs över till spelkonsolen via usb - kabel eller genom att lägga in den på ett minneskort som sedan stoppas i spelkonsolen .
+uppdatering från umd som finns med vissa spel .
+att systemprogramvara inkluderas på umd beror ofta på att spelet kräver den bifogade systemprogramvaran för att fungera .
+stanisław marcin ulam , ( på polska stanisław marcin ułam ) född den 13 april 1909 lviv / lwów / lemberg i dåvarande galizien och död den 13 maj 1984 santa fe , new mexico , var en polsk - amerikansk matematiker som deltog i manhattanprojektet , uppfann monte carlo - metoden .
+stanisław ułam , av polsk - judisk börd , föddes i lviv / lwów / lemberg och utbildade sig till ingenjör och doktorerade sedermera i matematik vid lwóws / lvivs polytekniska högskola .
+stanisław ulams farbror michał ułam , en byggingenjör och framgångsrik byggherre , ägnade sig även åt spel vid kasinot i monte carlo , och efter flertal familjedraman begick han 1938 självmord i monte carlo .
+stanisław ulam utvecklade monte carlo - metoden , vilket är en metod för att lösa vissa problem numeriskiskt och är en viktig metod inom beräkningsvetenskapen .
+han beskrev även primtal visuellt med ulams spiral .
+inom talteorin beskrev han det som kom att kallas för ulam - tal .
+stanisław ulam , tillsammans med enrico fermi , john pasta och mary tsingou , studerade , med hjälp av numeriska simuleringar , det som har kommit att kallas för fermi – pasta – ulam problem , vilket ha uppfattats som en paradox inom kaosforskningen .
+stanisław ulam deltog i manhattanprojektet , det projekt som syftade till att konstruera kärnvapen , och som resulterade i att atombomberna över hiroshima och nagasaki kunde fällas .
+han anses , tillsammans med edward teller , vara " vätebombens fader " .
+ulam utvecklade monte carlo - metoden för de beräkningar som krävdes för designen av , kanske främst , the fat man .
+metodens namn anses ha uppkommit i beaktande av michał ułams livsöde .
+ulam föreslog kärnkraftsdrivna raketer .
+stanisław ulam , a collection of mathematical problems , new york , interscience publishers , 1960 .
+mark kac och stanisław ulam , mathematics and logic : retrospect and prospects , new york , praeger , 1968 .
+dover paperback reprint edition ca .
+1990 .
+stanisław ulam , adventures of a mathematician , new york , charles scribner ' s sons , 1983 ( självbiografi ) .
+stanisław ulam , science , computers , and people , boston , birkhauser , 1986 .
+necia grant cooper , roger eckhardt , nancy shera , editors , from cardinals to chaos , cambridge university press ( 1989 ) .
+stanisław ulam , analogies between analogies : the mathematical reports of s .
+m .
+ulam and his los alamos collaborators .
+berkeley : university of california press , 1990 .
+karel václav klíč , på tyska karl wenzel klietsch , född den 31 maj 1841 i hostinné , död den 16 november 1926 , i wien var en böhmisk konstnär , satiriker , fotograf , grafiker och uppfinnare som är känd för att ha bidragit till utvecklingen av fotogravyren ( heliogravyr ) – särskilt då rotogravyren som använder en cylindrisk graverad vals i stället för platta .
+.
+denna gravyrmetod snabbade upp tryckningen av stora upplagor ( som av böcker , tidningar eller tidskrifter ) och blev därigenom lönsam trots att det var billigare att framställa plattor .
+klíč var son till en kemist som efter en konkurs öppnade en fotoateljé i brno .
+karel klíč började studera vid realskolan i prag , men tvingades på grund av faderns finansiella problem att sluta skolan och börja arbeta i faderns laboratorium .
+1857 antogs han vid konstakademin i prag som 14 - åring , där han studerade måleri under eduard von engerth och august piepenhagen till 1861 .
+därefter arbetade han i faderns fotoateljé till 1866 .
+under denna tid skrev han satiriska artiklar för olika tidskrifter och började teckna karikatyrer .
+han flyttade till budapest 1867 där han arbetade för tidskriften borsszem jankó och vidare till wien 1869 för arbete på der floh som han lämnade 1872 för att tillsammans med ett par kollegor starta en egen tidskrift .
+han blev härigenom intresserad av tryckkonsten och började utföra egna experiment , varvid han cirka 1878 förbättrade den dåtida heliografin som utvecklats av henry fox talbot och skapade " talbot - klic - processen " som används än idag .
+1889 flyttade han till england där han tog över ledningen för heliografin vid ett tryckeri , vilket dock gick i konkurs , varefter han , via diverse tillfälliga arbeten och uppfinnandet av rotogravyren , 1895 grundade firman rembrandt intaglio printing company i lancaster tillsammans med samuel fawcett och bröderna edward och william storey .
+redan 1897 drog han sig dock tillbaka och återvände till wien .
+han uppfann även en metod för produktion av inläggningar i linoleum .
+genusvetenskap , eller genuskunskap , är en akademisk disciplin som huvudsakligen fokuserar på att kartlägga och analysera vilken roll kön och genus spelar i samhället .
+även frågor om sexualitet , klass , etnicitet eller andra typer av maktförhållanden kan studeras inom ämnet men det är vad man brukar kalla " genusperspektivet " som är den gemensamma nämnaren .
+att anlägga ett genusperspektiv kan beskrivas som att betrakta livet och samhället som konsekvent präglat av förhållanden mellan könsroller .
+idéer om könsroller anses existera i all mänsklig erfarenhet och verksamhet och dessa idéer förmodas ligga till grund för hur sociala strukturer formas .
+genusvetenskaplig forskning kan innefatta allt från övergripande materialistiska analyser av resursfördelning i samhället till kartläggning av informella maktstrukturer i en specifik , begränsad kontext .
+genusperspektivet används , och utvecklas , även inom många andra discipliner än den rent genusvetenskapliga .
+när man talar om feminismens utveckling talar man ofta om tre vågor , en analogi som uppstått i och med att feminismens historia ser ut att ha präglats av gradvis stegrande uppgång följd av fall , följd av uppgång på nytt .
+det var med den andra vågen som kvinnorörelsen började vända blicken mot vetenskapen och man hävdade då att vetenskapen var androcentrisk och könsblind .
+här syftade man bland annat på att studier som utgav sig forska på ” människor ” faktiskt bara forskade på män , och att beskrivningar av kvinnors erfarenheter till stor del saknades i vetenskapen .
+” women ' s studies ” blev således ett forskningsämne på amerikanska universitet i slutet på 1960 - talet och på 1970 - talet började det som vi idag kallar genusvetenskap växa fram i sverige , då under beteckningen kvinnohistoria eller kvinnovetenskap .
+kvinnovetenskapens huvudsakliga syfte var initialt att synliggöra kvinnor och kvinnors erfarenheter då man ansåg att den tidigare mansdominerade forskningen misslyckats med detta .
+forskningen var vid denna tid huvudsakligen tilläggsforskning , den försökte " täppa till hål " i tidigare forskning .
+namnet kvinnovetenskap ( women ' s studies ) var en tydlig signal för ståndpunkten att kvinnors erfarenheter var relevanta i vetenskapliga sammanhang , och detta är en av orsakerna att namnet dröjt kvar även då forskningen kommit att få ett mycket bredare fokus .
+idag har dock namnet genusvetenskap ( gender studies ) blivit allt mer utbrett .
+detta beror bland annat på att teorierna utvecklats till att inkludera mer förfinade och varierande förståelser av den process varigenom skillnad mellan könen skapas och upprätthålls .
+en annan vidareutveckling är att man på ett nytt sätt börjat uppmärksamma maskulinitet , det vill säga manliga könsroller och de för - och nackdelar som följer av den plats män tilldelas i det könsstrukturerade samhället .
+i sverige är trenden att börja beskriva forskningen och utbildningen som genusvetenskap snarare än kvinnovetenskap tydlig då 20 av 22 centra för kvinno - / genusforskning på svenska universitet år 2006 har ordet ” genus ” i sitt namn .
+genusvetenskaplig teori är i mångt och mycket det samma som feministisk teori och inom genusvetenskapen används begreppen ofta synonymt .
+även om alla de som idag anses ha bidragit till den teoretiska utvecklingen inte själva kallade sig feminister ( exempelvis på grund av att ordet ännu inte börjat användas och / eller på grund av patriarkala strukturer som gjorde benämningen ofördelaktig ) så är det möjligt att urskilja en kanon ( jämför med kulturell kanon ) , alltså en uppsättning texter och författare som oftare än andra betraktas som tillhörande de " feministiska klassikerna " ( se till exempel esseveld & larsson 1996 ; östholm 2006 ) .
+bland dessa kan exempelvis nämnas mary wollstonecrafts " till försvar för kvinnans rättigheter " ( 1792 ) , j .
+s .
+mills " the subjection of women " ( 1869 ) och simone de beauvoirs ” det andra könet ” ( 1949 ) .
+exempel på svenska feministiska klassiker är ellen keys ” missbrukad kvinnokraft ” ( 1896 ) , elin wägners ” väckarklocka ” ( 1941 ) och i modernare tid nina björks " under det rosa täcket " ( 1996 ) .
+den genusvetenskapliga kunskapsbildningen under den senare hälften av 1900 - talet är både omfattande och heterogen .
+genusvetenskapen är i sin grund tvärvetenskaplig och har influenser från bland annat sociologi , filosofi och psykologi .
+en av de stora tänkare vars teorier haft särskilt stort inflytande för den genusvetenskapliga sociologin är karl marx , både i sig själv och genom efterföljare som louis althusser och antonio gramsci .
+detta trots att marx själv inte hade så mycket att säga om kvinnor och genus .
+i den psykoanalytiskt influerade feminismen har jacques lacans omläsning av freud på samma sätt haft stor betydelse ( zoonen 1994 ; se även kaplan 2000 ) .
+här skall dock noteras att det inte handlar om något oreflekterat anammande av tidigare teorier utan till stor del kritiska läsningar och omarbetningar .
+genusvetenskapen har i sin tur haft inflytande på andra områden vilket inte bara resulterat i integrering av genusperspektiv i olika discipliner utan också i att tydligt interdisciplinära vetenskaper börjat växa fram .
+exempel på sådana är genushistoria och genusmedicin .
+pilcher och whelehan ( 2004 ) framhåller att genusvetenskaplig teori ständigt sprider sig till nya ämnen även om integrering av genusperspektiv inte alltid sker utan svårigheter .
+under 1920 - och 1930 - talen såg samhällsvetenskapliga forskare könsroller ( femininitet och maskulinitet ) som önskvärda karaktärsdrag hos kvinnor respektive män .
+huruvida man var en representativ man eller kvinna ansåg man kunna mäta med personlighetstester .
+denna syn på könsroller revolutionerades på 1960 - talet genom att feminister hävdade att könsrollerna inte var givna av naturen , utan att de tillskrevs människor av kulturen .
+feministerna menade att sådant som att män skulle vara försörjare och kvinnor hemmafruar inte var en biologisk " naturlighet " utan en orättvis idé , då försörjarrollen gavs högre status .
+ett genomgående teoretiskt grepp i genusforskningen har sedermera varit att skilja på det biologiska könet ( kön ) och det socialt konstruerade könet ( könsroll ) .
+genus , från latin och betyder " födelse " eller " ursprung " , började användas mer allmänt i sverige på 1980 - talet .
+genus kom då att ersätta begreppet könsroll bland annat då det senare upplevdes signalera att en könsidentitet var något man bara kunde hoppa i eller ur , som en skådespelare på teatern växlar mellan roller .
+genus är dock även ett vidare begrepp än könsroll i det att det inte huvudsakligen eller enbart syftar till en viss identitet utan också hur könsskillnader konstrueras i social interaktion och hur dessa skillnader förhåller sig till varandra .
+genus kan ses både som ett tillstånd och som en process och analyseras både på mikro - , meso - och makronivå .
+genus kan inte sägas tillhöra något särskilt samhälleligt område , det kan studeras överallt eftersom uppdelningen av människor efter kön genomsyrar samhället .
+enligt vetenskapsrådet kan detta beskrivas som att " genus är en term som pekar på en särskild aspekt av allt mänskligt liv " .
+uppdelningen i kön och genus är inte oomstridd .
+teoretiker som exempelvis judith butler hävdar att även kön måste betraktas som en social konstruktion eftersom föreställningarna om kön redan finns i världen när barnet föds ( se butler 1990 ) .
+enligt en sådan teori kan uppdelningen i kön och genus ses som något som essentialiserar kön , det vill säga får det att framstå som att det under könsrollerna finns en " naturlig " grund .
+i praktiken ser det nu ut så att vissa forskare använder sig av båda begreppen " kön " och " genus " ( eller " sex " och " gender " ) medan andra föredrar att bara använda ett av dessa .
+det genusforskare har gemensamt är dock att de alla forskar på vad de menar sociala konstruktionen av män och kvinnor , hur denna konstruktion upprätthålls och vad den får för konsekvenser .
+att anse att genus är en social produkt är i det här sammanhanget inte det samma som att förneka den materiella existensen av rent fysiska skillnader mellan människor .
+däremot så anser många genusvetare att vår uppfattning om vad som är biologiskt är kulturellt påverkad .
+hur mycket av vår förståelse av kön som är beroende av det sociala råder det delade meningar om .
+en vanlig socialkonstruktivistisk ståndpunkt är dock att det materiella i sig inte kan skapa någon förståelse utan att vi behöver ett språk och en social värld för att kunna skapa mening ( se till exempel hall 1997 ) .
+det är sådan socialt konstruerad kunskap som ofta analyseras i genusvetenskap .
+den största delen av genusvetenskapen är socialkonstruktivistisk , men exempel på en feministisk teoretiker som bestridit idén att genus är en social konstruktion är shulamith firestone som i sin the dialectic of sex ( 1970 ) hävdade att kvinnors förmåga att föda barn är vad som gör dem underordnade män .
+det enda sättet kvinnor kan bli fria från mäns uppfattade förtryck är enligt denna teori att utveckla tekniska möjligheter att slippa föda barn .
+uttrycket binär könsuppfattning brukar användas om tanken att det finns två motsatta kön .
+binärt ( bi = 2 ) är något som kan anta ett av två värden , ofta betecknade 0 och 1 eller udda - jämnt .
+ett exempel är näst sista siffran i det svenska personnumret , där udda står för det juridiska könet man och jämnt för det juridiska könet kvinna .
+linjärt kön handlar om uppfattningen att en persons kropp , personnummer , könsidentitet , pronomen , namn , könsuttryck och reproduktiva organ alltid är entydigt maskulina eller feminina och stabila livet ut .
+linjärt är någonting som följer en linje .
+den som följer idealet om linjärt kön kan kallas cisperson .
+synen på kön som binärt definierar transpersoner som avvikare , enligt den så kallade tvåkönsnormen .
+olika genusvetenskaplig analyser har beskrivit hur en binär könsuppfattning också är en förutsättning för heteronormen , det vill säga antagandet om att heterosexualitet – att kvinnor ska begära män , enbart män , och vice versa – är naturlig och omfattar alla .
+andrafiering beskriver en process där till exempel icke - vita och kvinnor definieras som ” de andra ” .
+begreppet är centralt inom bland annat postkolonial feminism och visar på en tvåriktad process där föreställningen om vissa personer som “ de andra ” samtidigt skapar en föreställning om ett “ vi ” .
+den huvudsakliga funktionen som denna process fyller behöver alltså inte vara att konstruera grupper som just de andra , utan att skapa ett vi .
+konstruktionen av ” de andra ” sker ofta i det vardagliga och visar sig genom förutfattade meningar , föreställningar och normer om andra personer .
+genom bland annat bilder , språk och stereotyper görs exempelvis minoritetsgrupper till någonting i grunden annat än majoritetsgruppen i ett samhälle , skillnaderna mellan grupperna förstärks och grupperna tillskrivs en viss position i ett hierarkiskt system .
+begreppet normkritik slog igenom i sverige i början av 2000 - talet men den normkritiska metoden har en längre historia .
+feminister , queeraktivister och teoretiker har haft betydelse för dess framväxt och idag används normkritik både inom forskning och som metoder inom exempelvis förskola / skola och på olika arbetsplatser .
+enligt olika genusvetenskapliga teorier om normkritiskt arbete är utgångspunkten att det är rådande normer och inte den som utsätts för diskriminering som är problemet .
+enligt teorin är målet för normkritiskt arbete är inte att skapa samhällen eller sociala sammanhang utan olika normer , men normer förändras i samspel med olika ekonomiska och materiella förhållanden i samhället , och de är möjliga att påverka genom aktivt förändringsarbete .
+genusordning är ett begrepp som används för att benämna den sociala struktur som skapar och upprätthåller maktrelationer mellan kvinnor och män .
+begreppet genusordning ( gender order ) utvecklades av jill matthews 1984 .
+enligt matthews sammanfattar begreppet förhållandet att alla samhällen gjort skillnad mellan kvinnor och män , men att denna skillnad gjorts på olika sätt i olika tider och i olika kulturer .
+genusordningen är inte nödvändigtvis ett patriarkat , den kan även ta form i egenskap av ett jämställt eller matriarkalt samhälle .
+den anses också , eftersom den delvis är ett resultat av mänsklig praktik , vara föränderlig .
+folk kan både foga sig efter eller utmana den för tillfället rådande genusordningen .
+ett vanligt exempel på hur genusordningen rent praktiskt kan ses i samhället är när man noterar att kvinnor är frånvarande inom olika samhälleliga maktområden .
+man kan också i sammanhanget tala om en mer allmän genussegregering i samhället och ett exempel på detta kan vara samhällets genusarbetsdelning .
+inom vissa yrken återfinns fler kvinnor , och inom vissa yrken återfinns fler män .
+dessa yrken kan ses som genuskodade ( se gendered ) , det vill säga att idéer om hur kvinnor respektive män är eller bör vara överensstämmer med föreställningarna om vilken typ av människa som är lämpad för ett visst yrke .
+ett annat sätt att se på genusarbetsdelningen är att studera vilka arbetsuppgifter i samhället som över huvud taget betraktas som ” yrken ” .
+hushållsarbete , vilket till stor del varit kvinnors ansvar , kan exempelvis ses som ett obetalt arbete .
+detta kan sedan vidare problematiseras med etnicitetsperspektiv ( se intersektionalitet nedan ) när man konstaterar hushållsarbete inte alltid gjorts av husmodern utan att svarta kvinnor i vissa länder haft som yrke att sköta vita medelklasskvinnors hushållsarbete .
+dikotomi betecknar inom genus och samhällsvetenskap någonting som är delat i två motsatta kategorier .
+ett exempel inom genusteori är idén om en binär könsuppfattning , där kvinnor och män ses som två kategorier med egenskaper ( kvinnliga och manliga ) som är motsatta och ömsesidigt uteslutande ( antingen eller ) .
+med en sådan könsuppfattning finns det inte utrymme för nyanser eller mellanting , och modellen utesluter personer som identifierar sig som varken kvinna eller man ( icke - binär ) .
+detta kan illustreras genom teorin om genussystemet , enligt vilken varje samhälle skapar och upprätthåller en ordning där kvinnor och män tillskrivs olika uppgifter , roller och positioner .
+det kan även yttra sig bland annat i en könssegregerad arbetsmarknad , där kvinnor och män befinner sig i olika sektorer .
+både ekofeministiska och postkoloniala forskare har utformat teorier som vidare beskriver hur en världsbild präglad av dikotomier har legitimerat olika dominansförhållanden och förtryck : människans herravälde över naturen , patriarkala samhällsordningar , såväl som kolonialismen och rasismen .
+genom historien har det ena ledet i varje av dessa motsatspar ( dikotomi ) överordnats det andra , så att det bildas associationskedjor av över - och underordning .
+patriarkat är ett centralt begrepp inom genusvetenskap som kan förstås som ett system där män innehar den politiska och ekonomiska makten .
+kunskap om patriarkat och patriarkala strukturer kan inom genusvetenskap både användas för att beskriva , analysera och förstå hur ojämställdhet skapas och upprätthålls i dagens samhälle .
+patriarkala strukturer kan med denna teoretiska ingångspunkt sägas ha starkt inflytande i olika samhällsstrukturer , men är enligt olika teorier ingenting som ensamt bestämmer en persons position i samhället eller familjen .
+begreppet har ifrån olika teoretiska infallsvinklar kritiserats för att vara för endimensionellt då olika faktorer som till exempel klass , etnisk bakgrund och funktionalitet inte tas hänsyn till .
+för att ta arbetsmarknad som exempel så ser vi att löneskillnader inte bara existerar mellan gruppen kvinnor och gruppen män , utan till exempel en persons eller en persons föräldrars bakgrund både geografiskt och utbildningsmässigt kan påverka ens position på arbetsmarknaden och inkomst .
+i engelskan används ofta en adjektivform av gender , gendered för att beskriva att något uppvisar skillnad enligt en viss uppfattad genusordning .
+om man exempelvis utgår från att en genusordning är strukturerad i två genus , ett manligt och ett kvinnligt , kan en sak , en egenskap , en organisation eller ett fenomen vara kodat som maskulint eller feminint .
+exempel på en sådan kodning kan vara färger .
+rosa anses kanske i en viss kultur vid en viss tid vara feminint medan blått upplevs vara maskulint .
+det finns ingen allmänt vedertagen svensk version av begreppet gendered men exempel på möjliga översättningar är genusifierad , genuspräglad , könad , könskodad eller genuskodad .
+ordet cisperson används ofta för att visa på hur en individs biologiska och juridiska kön hänger ihop med vederbörandes könsidentitet .
+termen cis används även exempelvis inom aktivism och genusvetenskap för att belysa hur olika samhällsfunktioner så som skola , vård och rättsväsende utgår från en cisnormativitet , någonting som enligt teorin definierar personer som inte ryms inom tvåkönsnormen som avvikande .
+enligt olika genusvetenskapliga teorier är begreppet cisprivilegier centralt , det vill säga analyser av den privilegierade position som följer med att vara cisperson .
+begreppet används även för att kunna visa på hur föreställningar om en kvinnlig gemenskap som utgörs av heterosexuella ciskvinnor många gånger står i centrum för feministiskt kunskapande .
+någonting som får konsekvenser både för vilken forskning som görs , vilken kunskap som anses viktig och vilka subjekt som förstås som centrala .
+homosocialitet innebär att ett kön deltar i , eller kraftigt dominerar , ett visst socialt sammanhang .
+begreppet utvecklades inom genusvetenskap för att förklara hur män identifierar sig med , söker sig till och förstår sin sociala position i förhållande till andra män .
+enligt genusvetenskapliga teorier blir kvinnor uteslutna ur dessa sociala sammanhang , dels för att inte störa den ofta ganska intima kulturen , och dels för att de utifrån etablerade maktordningar inte har de ekonomiska , sociala och politiska resurser som enligt teorin anses göra det värt att inkludera kvinnor i vissa grupper .
+homosocialitet är bland annat ett begrepp som används för att analysera olika diskriminerande förhållanden inom rekryteringsprocesser eller utnämningsprocesser i styrelser ( se även kvotering ) .
+inom genusvetenskaplig teori har hegemoni som begrepp kommit att användas för att analysera en viss form av maskulinitet som hegemonisk inom könsmaktsordningen .
+hegemonisk maskulinitet förstås här som en norm , och de normativa egenskaperna omfattas i olika hög grad av olika grupper av män .
+enligt teorin kan bilden av hegemonisk maskulinitet förändras , och det är olika former av maskuliniteter som ses som eftersträvansvärda i olika kulturer och socioekonomiska grupper .
+exempelvis betraktas homosexuella och feminina män enligt denna förståelse av hegemonisk maskulinitet som underordnade , och genom att dessa definieras som avvikare från normen förstärks idealet för dem som eftersträvar det .
+begreppet makt är centralt för genusforskning och annan kritisk teori för förståelsen av hur samhällen och sociala relationer konstrueras .
+ojämlikhet kan förstås som en form av maktobalans där vissa personer har större möjligheter att påverka sina liv och samhället än andra .
+det finns många olika maktuttryck .
+makt kan vara verksamt på flera olika nivåer i samhället , bland annat i mellanmänsklig interaktion och inbyggd i social och samhällelig organisering på både lokal och global nivå .
+ett viktigt tema inom genusforskning är makten över kunskap .
+med makten över kunskapen kan menas både vem eller vilka som ” producerar ” kunskap och vilken sorts kunskap som räknas och anses vara viktig ( situerad kunskap ) .
+en kritisk analys av processer och samhällsordningar som belyser och ifrågasätter maktrelationer och maktstrukturer kan kallas maktkritisk .
+kunskapen om att det finns systematiska ojämlikheter i ett samhälle som påverkar enskilda individer är grundläggande för ett strukturellt perspektiv på makt och ojämlikhet .
+exempel på system och strukturer som delar in och över - och underordnar personer i olika grupper med olika tillgång till makt är sexism , rasism ( se även rasifiering ) och funkofobi .
+att förstå att det finns strukturer som påverkar individers möjligheter i livet är inte samma sak som att säga att alla individer påverkas på samma sätt av dessa strukturer .
+vi har olika förutsättningar med oss både biologiskt och socialt och flera personer kan aldrig existera på precis samma plats i den komplexa väv som dessa strukturer väver .
+en person är aldrig påverkad av endast en struktur , exempelvis baserad på kön , utan är alltid samtidigt påverkad av och del i flera olika strukturer ( se även intersektionalitet ) .
+klass är en samhällsvetenskaplig term som används för att analysera olika socioekonomiska indelningar i samhället .
+feministisk och antirasistisk kritik av traditionell marxistisk teori har menat att alltför snävt fokus på ekonomisk ojämlikhet och kapitalistiska produktionsförhållanden kan resultera i en syn på klass som riskerar att utestänga andra grupper än dem som passar in i stereotypa föreställningar om arbetaren och arbetarklassen .
+enligt feministiska och intersektionella teorier kan klassförhållanden inte begripliggöras helt åtskilt från andra maktordningar som kön , etnicitet , funktionalitet och sexualitet .
+det som utifrån ett håll kan förstås som ojämlikhet utifrån klass kan alltså även ses som ett uttryck för maktrelationer utifrån etnicitet eller härkomst .
+performativitet är ett begrepp som används för att betona hur alla människor aktivt förhåller sig till genusordningen .
+grundtanken i begreppet härstammar från språkfilosofen j .
+l .
+austin ( 1922 - 1960 ) som menar att performativa yttranden är sådana som inte bara beskriver , utan faktiskt också gör ( eng .
+perform ) det de beskriver .
+austin har därför myntat begreppet språkhandling eller talakt .
+som exempel på detta kan ges den konstituerande språkhandlingen i giftermålet .
+giftermålet existerar inte förrän prästen har förklarat att paret nu är ” man och hustru ” .
+begreppet performativitet brukar dock idag i genusvetenskapliga sammanhang förknippas med teoretikern judith butler .
+eftersom butler anser att en individs kön inte i någon relevant bemärkelse existerar förrän det tilldelas personen ( exempelvis vid födseln genom yttrandet " it ' s a girl / boy !
+" ) så ser butler sådana handlingar som en explicit aktiv del i skapandet av skillnad mellan könen .
+performativiteten implicerar alltså att utan handlingar som syftar till att skapa skillnad mellan kön skulle en sådan skillnad inte kunna uppfattas .
+härvidlag följer att det går att analysera hur människor i samhället iscensätter eller ” gör kön ” .
+butler menar inte att dessa ” iscensättanden ” i allmänhet är medvetna , men hävdar att det går att göra medvetet motstånd genom att uppträda på ett icke - normativt sätt .
+frågor som postkolonial teori ställer är vilken roll det koloniala arvet spelar i dagens värld , och hur det återskapas både lokalt och globalt i nutida samhällen .
+feministiska teorier har på många sätt influerat den postkoloniala teorin , och vice versa .
+även om feministisk teori och postkolonial teori är två olika fält så kan de förenas i vad som kan beskrivas som ett sökande efter ett alternativt vetande där kritiska perspektiv på kunskapsproduktion , universalism , makt och dominerande världsbilder möts .
+idag har det växt fram en postkolonial feminism som beskriver hur sexism , rasism och homofobi kan kopplas ihop med ett ifrågasättande av globala dominansformer , där det koloniala arvet spelar en central roll .
+kunskapsproduktion och möjligheten till att skapa utrymme för nya kunskapssubjekt är centrala teman i postkolonial feminism .
+det vill säga vilka berättelser och vilka personer som har plats och utrymme i utveckling och produktion av kunskap ( se även situerad kunskap ) .
+postkolonial feminism ställer här frågor om makt och kunskap som utmanar den västerländska idén om överlägsenhet , relaterat till föreställningar om till exempel kön , sexualitet , rasifiering och exploatering .
+intersektionalitet bör inte ses som en övergripande teori , utan snarare som ett analytiskt hjälpmedel eller begrepp som inte strävar efter att rangordna identitetskonstruktioner , utan fokuserar på hur de är sammanflätade på olika nivåer , såsom det politiska , det representationella , eller det strukturella .
+exempelvis ses kvinnor aldrig enbart som kvinnor eftersom könsmaktsordningen – i samma utsträckning som etnicitet , sexualitet eller klasstillhörighet – inte räcker för att förklara hur ojämlikhet uppstår och hur makt utövas .
+maktordningar kan inte rangordnas .
+ingen maktordning står över någon annan och det finns maktordningar inom varje maktordning .
+klassförtrycket ses alltså inte som viktigare eller mer grundläggande än könsförtryck eller rasism , till exempel .
+flera aspekter , som kön , etnicitet , religion , ålder , klass och sexuell läggning , spelar alla in i bestämmandet av en individs identitet och dess villkor .
+en intersektionell analys bygger på postmodern feministisk teori , queerteori , postkolonial teori och black feminism .
+syftet är inte att enbart synliggöra hur avvikande , underordnade eller exkluderade identiteter ( t .
+ex .
+” icke - vit etnicitet ” , ” transsexualitet ” eller ” arbetarklass ” ) produceras i dessa skärningspunkter , utan att uppmärksamma till exempel ” vithet ” , ” heterosexualitet ” , ” överklass ” som identitetskategorier .
+man menar alltså att kön inte kan separeras från andra analyskategorier .
+vi är med andra ord ” mer än bara kvinnor och män ” .
+rasifiering innebär att olika människor , med olika erfarenheter , åsikter och bakgrunder tillskrivs en grupptillhörighet , alltså görs till en grupp , utifrån föreställningar baserade på exempelvis yttre egenskaper ( så som hudfärg och hårfärg ) , kultur och religion .
+analyser av rasifiering förutsätter att ras och etnicitet förstås som sociala konstruktioner där så kallade rasifieringsprocesser skapar olika rasidentiteter och grupper .
+dessa processer äger rum både på strukturnivå , så som inom statliga institutioner , men också på mellanmänsklignivå i vardagen .
+inom genusvetenskaplig teori är rasifiering ett centralt begrepp inom postkoloniala och intersektionella feministiska perspektiv .
+vithet som teoretiskt begrepp är centralt inom disciplinen kritiska vithetsstudier .
+begreppet syftar bland annat på vithet som norm och ideologi med utgångspunkt i olika postkoloniala teorier kring rastillhörighet .
+uttrycket ” vit ” handlar alltså inte endast om en persons hudfärg utan kan förstås enligt teorin som en globalt strukturerande norm som innebär att ” vara vit ” medför fördelar socialt , ekonomiskt och politiskt .
+vithet eller att vara ljushyad blir här enligt teorin en statusmarkör som relaterar till en normativ position .
+enligt postkoloniala teorier om vithet visar denna position hur samhällens rasifieringsprocesser formar olika system för privilegier och överordning .
+centralt inom kritiska vithetsstudier är problematisering av hur vithet ofta förstås som ” en osynlig norm ” .
+för feminism och genusvetenskap är vithet som kategori central för att visa hur även dessa områden är starkt påverkade av vithetsnormen .
+exempelvis gällande vilka frågor som får rymmas inom feministiska kamper , vilka personer som finner en plats i dessa rörelser och vilka problemformuleringar och begrepp som används .
+situerad kunskap är en teori inom genusvetenskap som innebär en kritik av föreställningen om forskaren som en neutral observatör av verkligheten .
+enligt teorin existerar det en relation mellan kunskapsproduktion och olika maktordningar som kön , klass , etnicitet , funktionalitet och sexualitet .
+kunskapen om ens sociala position , formad av rådande maktordningar , är enligt teorin en förutsättning för kunskap om samhället och människan .
+uttrycket myntades av bland annat donna haraway i en analys av hur etablerandet av vetenskap i modern bemärkelse från 1500 - talet och framåt var del i skapandet av en ny form av objektivitet .
+den föreställda förmågan om att vara en neutral observatör , att kunna se allt från ingenstans utan att själv bli sedd , kallas inom feministisk vetenskapsteori för " gudstricket " .
+begreppet situerad kunskap analyserar och lyfter frågor om hur forskarens möjlighet att få kunskap om verkligheten begränsas av olika strukturella maktförhållanden .
+en enskild forskare kan enligt teorin aldrig vara absolut neutral .
+anspråken på objektivitet kan däremot stärkas av att forskaren – och hens sociala och kulturella förståelser – synliggörs i forskningsprocessen .
+tolkningarna av verkligheten är enligt teorin om situerad kunskap alltid ofullständiga , och genom att uppmärksamma denna begränsning tar forskaren ansvar för att göra kunskapen mer tillförlitlig .
+eftersom kunskap produceras i specifika sociala sammanhang finns det , beroende på vad det handlar om , erfarenheter som är av värde för att kunna få kunskapen .
+det kan röra allt från att ställa de rätta frågorna till att se vilka erfarenheter och perspektiv som osynliggörs .
+kunskap om förtryckande sociala strukturer och relationer blir exempelvis mer trovärdiga om utgångspunkter tas i de förtrycktas position och erfarenheter .
+ett aktuellt exempel handlar om diskriminering och förtryck utifrån föreställningar om etnicitet , såsom afrofobi .
+när personer som har erfarenhet av detta kommer till tals produceras ny kunskap om de förtryckande strukturerna , detta kallas ståndpunktsepistemologi .
+begreppet social konstruktion började användas ur en ambition att förklara hur människor uppfattar sin sociala verklighet .
+begreppet har vidareutvecklats inom kritisk teori och genusvetenskap för att visa att fenomen som kön , ras och identitet inte är naturligt givna , fasta eller oundvikliga .
+inom genusvetenskap har diskussionen kring social konstruktion utvecklats vidare genom bland annat ett ifrågasättande av den skillnad som ofta görs mellan biologisk kön och genus , eller socialt kön .
+heteronormativitet grundas i en föreställning om att det endast finns två kön , kvinna och man , och dessa två görs till varandras motsatser och förväntas åtrå och begära varandra .
+olika genusvetenskapliga teorier har här utvecklat kritiska perspektiv på hur heterosexualitet skapas som en samhällelig norm för människors sexualitet och problematiserat hur allt annat än heterosexualitet blir avvikande .
+queer som begrepp används inom genusvetenskap för att ifrågasätta olika föreställningar om att det uteslutande finns två kön som är varandras motsatser , kvinnor och män , samt att kvinnor har sexuellt begär till män och vice versa .
+dessa föreställningar brukar inom genusvetenskap kallas för heteronormen eller tvåkönsnormen .
+olika queerperspektiv inom genusvetenskap har här utvecklat en rad kritiska perspektiv på hur heterosexuella kvinnor bedöms vara centrumet i feminismens historia .
+transaktivism är rörelser som på olika sätt motsätter sig och problematiserar tvåkönsnormen .
+sprungen ur , och nu parallellt / sammanflätat med , transaktivismen är transfeminism .
+transfeminism är en idétradition som inkluderar transpersoner - och erfarenheter i analysen och utmanar de föreställningar om kön och könstillhörighet som är grundläggande för feminism .
+funktionalitet kan användas för att beskriva historiska , sociala , kulturella och materiella aspekter av våra kroppar och dess funktioner .
+precis som till exempel begreppet genus är funktionalitet ett begrepp som beskriver något som görs snarare än något som en person " har " eller " är " .
+i hur hög utsträckning och på vilket sätt din kropp anses vara " funktionell " beror till stor del på hur samhället är uppbyggt och vilka normer som finns kring vad en kropp ska klara av .
+ordet crip används som både någonting en kan kalla sig själv , och som en teori - cripteori .
+teorin visar på hur samhället är byggt för personer som har en specifik funktionalitet och att det finns en föreställning och en förväntan om att en kropp ska se ut och fungera på vissa sätt .
+cripteori är därför ett verktyg för att analysera och ifrågasätta dessa strukturer och makt kopplat till funktionalitetsnormer .
+i cripteori är normer kopplade till kön , kropp och sexualitet i fokus och olika teoribildningar gällande funktionalitet och crip har därför blivit centrala frågor inom genusvetenskap .
+i sin skrift " genusforskning i korta drag " lyfter vetenskapsrådet ( 2005 ) fram några särskilda utmaningar som den svenska genusvetenskapen står inför .
+bland annat menar vetenskapsrådet att det finns ett glapp mellan den internationella teoribildningen som karakteriseras av abstrakta och makroteoretiska debatter och " svenska forskares förkärlek för empirinära studier " .
+vetenskapsrådet menar också att det behövs en vidareutveckling av de genusvetenskapliga begreppen .
+här för vetenskapsrådet alltså fram viss kritik mot att den svenska genusforskningen inte riktigt " hänger med " i eller inte i tillräckligt stor utsträckning bidrar till den teoretiska utvecklingen samtidigt som man framhäver att de svenska genusforskarna är bra på empiriska , alltså mer praktiska studier .
+daphne patai and noretta koertge har föreslagit i boken professing feminism : education and indoctrination in women ' s studies att genusvetenskapens försök till att sprida en ideologi har lett till problem vad gäller trovärdighet i universitetsvärlden .
+- tidigare : kvinnovetenskaplig tidskrift .
+ryggmärgsbråck eller spina bifida , vanligtvis av typen myelomeningocele , är en defekt som uppstår under graviditetens första fyra veckor , då neuralröret som skall slutas och bilda centrala nervsystemet , det vill säga ryggmärg , hjärna och nerver , inte blir fullständigt slutet .
+delar av ryggmärgen med nerver och hinnor lämnas sålunda öppna i en bråcksäck utanför ryggraden .
+detta opereras vanligen under första dygnet efter födseln av en neurokirurg , som skär upp bråcksäcken och låter ryggmärgsvävnaden sjunka tillbaka ner i den delade ryggraden för att sedan försluta och eventuellt täcka bråckstället med till exempel en goretexplatta .
+ibland tar sedan en plastikkirurg vid och ser till att det blir möjligt att täcka bråcket med hud .
+ryggmärgsbråck innebär olika grader av förlamning ( ofta i benen ) eller muskelatrofi beroende på läge och skada .
+många barn med ryggmärgsbråck ( cirka 90 % ) får dessutom vattenskalle , hydrocephalus , och detta åtgärdas med en shunt som är en slags ventil som reglerar och leder ut överflödig ryggmärgsvätska via en slang som leder ner till bukhålan där den absorberas av vävnaderna .
+ökade inlärningssvårigheter och en aningen ökad risk för att få adhd har observerats hos barn med ryggmärgsbråck .
+ryggmärgsbråck innebär också att man får förändrade tarm - och urinfunktioner , ofta inkontinens av olika slag som kan behandlas med bland annat ren intermittent kateterisering , mediciner eller lavemang .
+detta upplevs ofta som det största handikappet i samband med ryggmärgsbråck , speciellt i tonåren .
+det finns också en tendens att barn med ryggmärgsbråck kommer i puberteten tidigare , och genom att vara uppmärksam på detta kan man genom medicinering fördröja den litet för att undvika att barnet slutar växa alltför tidigt .
+risken för ryggmärgsbråck kan reduceras om kvinnan äter folsyra före graviditet .
+en studie utförd år 2007 visade att av sveriges 20 – 25 ryggmärgsbråcksfall per år skulle eventuellt 5 – 10 av dem kunna undvikas om vetemjöl folsyraberikades i sverige .
+en sådan berikning skulle dock kunna medföra vissa risker och forskarna drar slutsatsen att en obligatorisk berikning inte är att rekommendra .
+det finns olika typer av ryggmärgsbråck .
+den vanligaste är myelomeningocele ( mmc ) , som också är den allvarligaste .
+två andra varianter av ryggmärgsbråck är lipomyelomeningocele och spina bifida occulta , vilka båda brukar ge mildare symptom än myelomeningocele .
+egyptens moderna historia börjar 1882 när landet kom att bli en del av den brittiska intressesfären .
+på 1870 - talet hade storbritannien skaffat sig intressen i egypten .
+efter oroligheter 1882 ockuperade engelsmännen landet och blev de som verkligen styrde landet bredvid dess nominella härskare , khediven , som lydde under den osmanska sultanens suveränitet .
+osmanska rikets deltagande i första världskriget på centralmakternas sida medförde i egypten en svår kris beroende på att khediven ställde sig på osmanernas sida .
+england tillkännagav att de övertagit landets försvar och i december 1914 förklarades egypten för brittiskt protektorat .
+khediven avsattes och efterträdaren fick titeln sultan av egypten som tecken på att den osmanska sultanens suveränitet över egypten var till ända .
+förhandlingar 1922 ledde de till en brittisk regeringsförklaring som innebar att protektoratet omedelbart skulle upphöra och egypten erkännas som en oberoende suverän stat .
+egypten blev ett självständigt kungarike under fuad i .
+storbritanniens inflytande på vissa angelägenheter förblev dock fortfarande stort .
+de nationalistiska strömningarna ledde till tilltagande inre oro och medförde starka slitningar med england .
+detta föranledde kung fuad 1928 att suspendera författningen och införa en kunglig diktatur .
+han avled 1936 och efterträddes av sin son farouk i .
+samma år kom ett nytt traktat till stånd mellan england och egypten i form av en militärallians inom nf : s ram föranlett av spänningen mellan england och italien under det italiensk - abessinska kriget .
+under andra världskriget förhöll sig egypten neutralt till 1945 , då det förklarade japan och tyskland krig , men de diplomatiska förbindelserna bröts med tyskland redan 1939 , med japan december 1941 och med vichyregimen i januari 1942 .
+för att revidera 1936 års fördrag inleddes förhandlingar 1946 med england och brittiska regeringen meddelade i maj samma år att alla brittiska trupper skulle dras bort från egypten .
+de engelsk - egyptiska förhandlingarna stupade emellertid på oenigheten om sudans ställning .
+egypten lade 1947 fram sina krav på sudan inför fn : s säkerhetsråd .
+britterna genomförde ändå utrymning av marinbasen alexandria och av kairo varvid garnisonen i kairo flyttades till kanalzonen .
+egypten deltog i 1948 års arabisk - israeliska krig .
+egyptiska regeringen sade 1951 upp fördraget med england av 1936 och proklamerade kung farouk som kung av egypten och sudan .
+storbritannien gick dock inte med på uppsägningen vilket ledde till blodiga sammanstötningar särskilt i kanalzonen .
+farouk tvangs vid en militärkupp ledd av muhammad naguib och gamal abdel nasser i juli 1952 att abdikera till förmån för sin son fuad och gick i exil .
+fuad ii var formellt kung av egypten fram till 18 juni 1953 då han sändes i exil när egypten blev republik .
+egypten blev republik den 18 juni 1953 med naguib som landets förste president , en position som nasser övertog 1954 .
+1956 lämnade de brittiska trupperna landet och egypten utropade sig självständigt och suezkanalen nationaliserades .
+under suezkrisen försökte frankrike och storbritannien återta kontrollen över suezkanalen tillsammans med israel , men stötte på kraftiga protester från usa och sovjetunionen .
+som följd av konflikten utvisades 25 000 egyptiska judar , ungefär hälften av det totala antalet , ur landet och deras egendom beslagtogs .
+återstoden utvandrade 1967 .
+syrien fick en radikal fraktion av baathpartiet som satte palestinas befrielse som ett av de viktigaste målen .
+egypten och syrien förenades 1958 i en union , förenade arabrepubliken , och även om den upplöstes 1961 slöt länderna därefter ett militärt samarbetsavtal .
+mindre strider började mellan syrien och israel och enligt sovjet hade israel dragit samman större trupper vid den syriska gränsen .
+egypten förbjöd israeliska fartyg att använda tiransundet och beslöt att fn : s fredsbevarande styrkor måste lämna egypten .
+jordanien ställde sina trupper under egyptiskt befäl .
+resultatet blev sexdagarskriget som blev ett stort bakslag för egypten .
+nasser tog på sig skulden för misslyckandet och deklarerade att han tänkte avgå men folket ville ha honom kvar och han ändrade sig .
+han avled 1970 .
+anwar sadat efterträdde nasser som president .
+i oktoberkriget 1973 försökte egypten och flera andra allierade återvinna områden som förlorats under föregående krig .
+israel togs med överraskning men slog tillbaka angreppen .
+resultatet av kriget blev en upprättelse för egypten och sinaihalvön återlämnades till egypten .
+sadat försökte få till stånd ett fredsavtal med israel och i camp david - avtalen slöt egypten som första arabland ett avtal med israel vilket ledde till kraftig kritik från andra arabländer och ett misslyckat försök att isolera egypten .
+sadat bröt med sovjetunionen och vände sig istället till usa och försökte införa marknadsekonomi .
+i kombination med korruption och nepotism blev resultatet att en liten grupp i samhället berikade sig medan det stora flertalet var fortsatt fattiga .
+när priset på bröd steg 1977 gick folket ut i demonstrationer och brände och plundrade i kairo .
+militären skickades ut och slog ner upproret .
+sadat bildade nationaldemokratiska partiet som kom att bli ett viktigt redskap för regimen för att behålla makten .
+sadat mördades 1981 i kairo under en militärparad .
+vicepresidenten och den förre flygvapenchefen hosni mubarak ersatte sadat som president .
+till en början visade mubarak milda drag när han släppte politiska fångar , minskade censuren och tillät ökad frihet för fackföreningar .
+vid den ekonomiska krisen i slutet av 1980 - talet försämrades ekonomin och för att kunna genomföra besparingarna tog mubarak till hårdare tag mot de oppositionella .
+han lyckades få stöd från usa genom att hänvisa till risken för att muslimska brödraskapet skulle få makten utan honom .
+han stödde usa i kriget mot saddam hussein 1990 - 1991 .
+under ett besök i addis abeba 1995 utsattes han för ett attentatsförsök .
+george w .
+bush deklarerade 2003 att det behövdes ökad frihet för folket i mellanöstern och mubarak pressades att inleda politiska reformer .
+2006 deklarerade han att han tänkte behålla makten till sin död .
+hans son lanserades som näste president .
+i januari 2011 startade stora folkliga demonstrationer med krav på ett slut på diktaturen , president mubaraks avgång och fria val .
+den 11 februari meddelades att mubarak avgått och en militärjunta tog över makten i landet .
+ett val till parlamentets underhus anordnades i slutet av 2011 och i början av 2012 .
+största parti blev frihets - och rättvisepartiet som kontrolleras av muslimska brödraskapet .
+presidentvalet 2012 vanns av frihets - och rättvisepartiets kandidat muhammad mursi som tillträdde den 30 juni 2012 .
+protester uppstod mot muhammad mursis presidentskap och den 3 juli 2013 avsattes han av militären och landet leddes nu på nytt av de väpnade styrkornas högsta råd och dess ordförande abdul fatah al - sisi tillsammans med den militärt tillsatta presidenten adli mansour .
+efter att han vunnit presidentvalet den 28 maj 2014 tillträdde abdul fatah al - sisi som president den 8 juni .
+psalm 21 är en svensk skräckfilm som utspelar sig i norrländsk miljö från 2010 i regi av fredrik hiller .
+filmen hade publikpremiär i sverige den 5 november 2010 .
+prästen henrik hornéus har alltid följt sin fars fotspår , men en dag bestämmer han sig för att lämna den norrländska byn för att istället börja predika för en församling i stockholm .
+men henrik plågas fortfarande av sitt förflutna i form av hemska syner och mardrömmar - som handlar om hans sedan länge döda mor .
+när han får beskedet att hans far dött under mystiska omständigheter beger sig henrik till sin hemort för att närvara vid begravningen och samtidigt försöka söka svar .
+i sin hemstad möts han av en sektliknande församling , och ju mer han gräver i det förflutna - desto aggressivare blir demonerna .
+" 9 din hand skall nå alla dina fiender ; din högra hand skall träffa dem som hata dig .
+10 du skall låta dem känna det såsom i en glödande ugn , när du låter se ditt ansikte .
+herren skall fördärva dem i sin vrede ; eld skall förtära dem .
+gustaf kurck , född 10 oktober 1624 på klackeborg i järstad i nuvarande mjölby kommun i östergötland , död 12 mars 1689 på ållonö i östergötland , var ett svenskt riksråd , friherre till lämpelä , herre till ållonö , näs , rotenberg , braheberg , simonstorp och rådenö .
+gustaf kurck tillhörde en gammal finländsk adelssläkt som 1651 hade upphöjts till friherrlig genom hans fader , riksrådet jöns knutsson kurck den yngre .
+sonen gustaf föddes i östergötland , men torde främst ha uppfostrats i finland , där fadern , efter att ha varit ståthållare först i åbo och därefter på viborgs slott , från 1631 var president vid åbo hovrätt .
+fadern , som var gift med en syster till axel oxenstierna , var en av finlands rikaste män och förde i åbo ett lysande hus .
+1634 förekommer gustaf kurck som student vid uppsala universitet och 1642 – 1643 vid universitetet i leiden .
+efter att ha tjänstgjort som officer i slutskedet av trettioåriga kriget befordrades han till överste för åbo och björneborgs kavalleriregemente 1651 och deltog i karl x gustavs vinterfälttåg 1656 .
+redan 1653 gav gustaf kurck en fin gåva till östra stenby kyrka .
+den välbärgade översten som året innan hade blivit sockenbo via sitt arvegods ållonö skänkte sin sockenkyrka en förgylld nattvardskalk och paten .
+dessa hade han kommit över i trettioåriga kriget .
+pjäserna utfördes på 1500 - talet av en tysk silversmed och vägde tillsammans 591 gram .
+kavalleristens ållonö sköttes under hans långa frånvaroperioder av en landbofogde .
+år 1658 blev han landshövding i östergötlands län och torde därmed definitivt ha slagit sig ned i sverige .
+i augusti 1664 kallades han till riksråd , liksom tidigare hans broder knut kurck .
+i denna egenskap utsågs han 1667 till krigsråd och ledamot av krigskollegium .
+ett par år tidigare , 1665 , blev han innehavare av häradshövdingesysslan i hammarkinds , björkekinds och östkinds härad .
+gustaf kurck talade ivrigt för sparsamhet och sträng hushållning med statens egendom , men var av helt annan mening när det gällde egen fördel .
+så begärde han i april 1667 för egen räkning en donation inom kexholms län och fick nu emot sig magnus gabriel de la gardie samt dennes vänner , som denna gång undantagsvis yrkade på sparsamhet och iakttagande av ett redan fattat beslut att icke vidare bortgiva några gods i detta län .
+icke desto mindre genomdrev gustaf kurck slutligen sin begäran .
+1667 ledde han försvaret mot den danska flottans härjningar längs smålandskusten .
+icke fullt så betydande som brodern knut kurck understödde han denne i striderna inom rådet och var i opposition mot magnus gabriel de la gardie , som 1660 genom karl x gustavs testamentariska förordnande hade utsetts till rikskansler , en post som tidigare i mer än 40 år hade innehafts av bröderna kurcks morbroder och efter denne deras kusin erik oxenstierna .
+1668 , då knut kurck var rådsminoritetens kandidat till posten som riksskattmästare , gav gustaf kurck emellertid sin röst åt de la gardies kandidat seved bååt mot löfte att få efterträda denne som guvernör över drottning kristinas förläningar .
+detta ämbete innehade han sedan under åren 1669 – 1674 .
+det sistnämnda året blev han lagman för kalmar läns och ölands lagsaga .
+det kan berättas att när bååt väl blivit riksskattmästare , behöll han dock sin generalguvernörsbefattning , vid vilken han trots allt efter någon tid tröttnade och begärde mot slutet av 1667 sitt avsked därifrån .
+under 1668 års riksdag gjorde nu bröderna kurck allt för att vinna drottning kristinas bevågenhet , och följande året blev också gustaf kurck verkligen generalguvernör över hennes underhållsländer efter bååt .
+det var dock inte lätt att länge vara kristina till nöjes och kurck fick inte heller längre än till 1674 behålla denna befattning .
+under dess innehavande hade han för övrigt gjort sig känd genom ett förfarande , varav han hade lika liten heder som av sättet för befattningens ernående .
+på ön ösel , som hörde till drottning kristinas underhållsländer , hade en stor mängd oordningar inritat sig .
+folket var okunnigt , oordentligt och vildsint , prästerna i hög grad råa och lastfulla , de medel , som anvisats till kyrkor , skolor och de fattiga , bortryckta eller förskingrade .
+för att söka förbättra dessa bedrövliga förhållanden ditsändes såsom superintendent en präst vid namn justus heinrich oldekop , en nitisk , driftig och tilltagsen , men också häftig och obetänksam man , som oförskräckt angrep missbruken , utan hänseende till stånd eller person .
+snart gjorde han sig också hatad av alla , och under tre års tid förhöll man hans lön ; men han lät inte skrämma sig , sparade inte heller på bittra utfall mot något var , och för några sådana förgripliga yttranden lät gustaf kurck stämma honom för rätta .
+då reste oldekop till stockholm och anklagade , å sin sida , generalguvernören att ha låtit muta sig , vilket hade till följd ett yrkande av denne , att oldekop , ehuru befullmäktigad superintendent , borde , såsom icke varande infödd svensk , betraktas såsom lösdrivare och därför träda i häkte under den tid han utförde sitt klagomål mot en rådsperson .
+detta bifölls av regeringen och , efter tre fjärdedels års stillasittande i det osunda fängelset , var mannen så försvagad , att han knappast kunde stå på benen .
+brahe , de la gardie och stenbock skaffade honom bättre utrymme och kost samt sökte även förmå gustaf kurck till eftergift , men förgäves .
+däremot uppretade man sinnesstämningen emot oldekop på ösel så , att först öns prästerskap och sedan hela därvarande borgerskapet inkom med klagomål mot den stränge ivraren .
+rannsakningen drog ut på tiden och oldekop fick kvarsitta i häktet .
+slutligen tillsattes en särskild domstol , varav ärkebiskopen var medlem , och då denne yttrade om oldekop , att han var en förståndig man , påstod knut kurck , att ärkebiskopen för ett sådant yttrande borde förklaras jävig .
+man ville tvinga oldekop till avbön för gustaf kurck , men han kunde ej förmås till ett sådant steg , vilket hans samvete förbjöd honom .
+dock , när tredje fängelseåret ingått , slappades oldekops motståndskraft , och han förklarade sig äntligen villig till den fordrade avbönen ; men nu påstod bengt horn , att kurck inte borde släppa honom så lätt , och denna uppmaning lydde kurck , ehuru både de la gardie bad honom åtnöjas med den erbjudna upprättelsen , och även karl xi , nu bliven myndig , föreställde kurck skriftligen , hur oldekop , genom så lång fängelsetid och genom förnekad ämbetsutövning , vore tillräckligen straffad för det fel han kunde ha begått , " och " , tillägger kungen , " vi tycka derföre , att i boren af kristligt medlidande något eftergifva och ej stå på högsta rätten , och vore en sådan försoning oss ganska angenäm ; dock alltid den lagliga rätten eder förbehållen " .
+på denna yrkade kurck fortfarande , varför kungen återförvisade målet till domstolen ; men ännu 1675 var det inte utrett .
+då uppsköt kungen dess vidare handläggning samt befallde oldekop resa till ösel och där återta sin syssla .
+det syntes emellertid hur farligt det var att den tiden anklaga ett riksråd och hur långsam rättegången kunde göras i dylika fall .
+karl xi : s maktövertagande 1672 kom emellertid för bröderna kurck liksom för magnus gabriel de la gardie så småningom att leda till en ekonomisk och personlig katastrof genom den 1675 igångsatta förmyndarräfsten , som kulminerade i maj 1682 , då knut och gustaf kurck tvingades begära avsked ur riksrådet och lämna sina övriga befattningar .
+gustaf kurck synes därefter ha varit hänvisad att leva på sina gods , av vilka dock flera hade blivit beslagtagna av kronan .
+ållonö hade han emellertid fått behålla , och sina sista år tycks han huvudsakligen ha framlevt på denna gård , där han också avled 1689 .
+gift 1654 med elsa beata banér , född den 5 juni 1634 , död den 11 april 1682 , dotter till axel banér och ebba abrahamsdotter brahe .
+ebba catharina kurck , född 1666 , död 1688 .
+kristine kurck , gift med gustaf oxenstierna , paret övertog ållonö och ägde det då ryssarna brände det 1719 .
+birger wassenius , född 26 september 1687 i vassända socken , västergötland , död 11 januari 1771 på samma plats , var en svensk astronom och lektor i matematik .
+wassenius var son till en kavallerist som , trots knappa ekonomiska förhållanden , gav sina söner möjlighet att studera .
+han tog studentexamen i skara 1712 med goda betyg .
+han var speciellt intresserad av matematik och fysik och för sin försörjning gav han privatlektioner i dessa ämnen parallellt med sina studier .
+efter fem år av studier vid uppsala universitet gav han 1717 ut sin första akademiska uppsats som handlade om planeten mars .
+den avslutades med beräkning av den venuspassage som skulle inträffa år 1761 .
