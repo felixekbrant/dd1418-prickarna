@@ -24,6 +24,7 @@ Kör:  python preprocess.py --outdir data
 
 import argparse
 import random
+import re
 
 from datasets import load_dataset
 
@@ -84,14 +85,46 @@ def tokenize(document):
     Delar en artikel i meningar och tokens, list[list[str]], allt i gemener.
     Skiljetecken blir egna tokens. Meningsgräns vid . ! ?
     """
-    # TODO
-    raise NotImplementedError
+    article_sentences = []
+    for line in document.split("\n"):
+        line = line.strip()
+
+        # Behåll bara löptext: rubriker, listor och kategorirader slutar inte med . ! ?
+        if not line.endswith((".", "!", "?")):
+            continue
+        
+        # Dela raden i tokens: ord (\w+ matchar även å, ä, ö) och enskilda skiljetecken
+        tokens = re.findall(r"\w+|[^\w\s]", line.lower())
+
+        # Bygg meningar: lägg till tokens tills ett meningsslut (. ! ?) avslutar meningen
+        current_sentence = []
+        for token in tokens:
+            current_sentence.append(token)
+            if token in {".", "!", "?"}:
+                article_sentences.append(current_sentence)
+                current_sentence = []
+
+    return article_sentences
+
+
+
 
 
 def split_documents(documents):
     """Delar artiklarna i 80/10/10 med random.Random(SEED). Returnerar (train, dev, test)."""
-    # TODO
-    raise NotImplementedError
+    # Blanda en kopia, så att listan som skickades in inte ändras
+    shuffled = list(documents)
+    random.Random(SEED).shuffle(shuffled)
+
+    # Antal artiklar i träning och utveckling; test får resten
+    n_train = int(0.8 * len(documents)) # 80 % av antalet artiklar, som heltal
+    n_dev = int(0.1 * len(documents)) # 10 % av antalet artiklar, som heltal
+
+    train = shuffled[:n_train]
+    dev = shuffled[n_train:n_train + n_dev] # artiklarna direkt efter träningsdelen
+    test = shuffled[n_train + n_dev:]
+
+    return train, dev, test
 
 
 def main():
