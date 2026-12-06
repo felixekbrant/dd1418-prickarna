@@ -20,6 +20,7 @@ Kör:
 
 import argparse
 
+from collections import Counter # import Counter
 from baseline import Baseline
 from common import read_sentences, strip
 from lexicon import build_lexicon, candidates, is_ambiguous
@@ -33,14 +34,116 @@ def evaluate(system, gold_sentences, lexicon):
     Returnerar en dict med (antal rätt, antal tokens) per mått, samma par per ord för de
     10 vanligaste tvetydiga orden, och en lista över fel (ord, gissning, facit, mening).
     """
-    # TODO
-    raise NotImplementedError
+    top_forms = top_ambiguous_forms(lexicon)
 
+    correct = Counter() # antal rätt per mått
+    total = Counter()   # antal tokens per mått
+    form_correct = Counter()
+    form_total = Counter()
+    errors = []
+
+    for gold in gold_sentences:
+        stripped = [strip(w) for w in gold]
+        guess = system.restore(stripped)
+        # utdata ska ha samma längd som indata
+        assert len(guess) == len(gold), f"{system.name}: fel längd på utdata"
+
+        for obs, g, ans in zip(stripped, guess, gold):
+            ok = g == ans
+
+            categories = ["totalt"]
+            if obs not in lexicon:
+                categories.append("okända")
+            elif is_ambiguous(lexicon, obs):
+                categories.append("tvetydiga")
+            else:
+                categories.append("otvetydiga")
+            if "a" in obs or "o" in obs:
+                categories.append("berörda")
+
+            for c in categories:
+                total[c] += 1
+                correct[c] += ok
+
+            if obs in top_forms:
+                form_total[obs] += 1
+                form_correct[obs] += ok
+
+            if not ok:
+                errors.append((obs,g, ans, " ".join(gold)))
+
+    return {
+        "mått": {c: (correct[c], total[c]) for c in MEASURES},
+        "per_form": {f: (form_correct[f], form_total[f]) for f in top_forms},
+        "fel": errors,
+    }
+
+# Måtten i den ordning de skrivs ut. "otvetydiga" räknas bara för kontrollen att
+# tvetydiga + otvetydiga + okända = totalt, och visas inte i tabellen.
+MEASURES = ["tvetydiga", "okända", "berörda", "totalt", "otvetydiga"]
+SHOWN = ["tvetydiga", "okända", "berörda", "totalt"]
+
+def top_ambiguous_forms(lexicon, n=10):
+    """De n vanligaste tvetydiga formerna, räknat i träningsdatan via lexikonet."""
+    ambiguous = [form for form in lexicon if is_ambiguous(lexicon, form)]
+    ambiguous.sort(key=lambda form: sum(lexicon[form].values()), reverse=True)
+    return ambiguous[:n]
+
+def fmt(pair):
+    """(rätt, totalt) -> '87.3 % (1234)'. Antalet tokens står alltid med."""
+    right, n = pair
+    return f"{100 * right / n:5.1f} % ({n})" if n else "   -  (0)"
 
 def print_results(results_by_system):
     """Skriver ut huvudtabellen och tabellen per ord, med procent och antal."""
-    # TODO
-    raise NotImplementedError
+    names = list(results_by_system)
+    width = 27
+
+    print("\nHuvudtabell: träffsäkerhet (antal tokens)")
+    print(f"{'Mått':<12}" + "".join(f"{n:>{width}}" for n in names))
+    for m in SHOWN:
+        cells = [fmt(results_by_system[n]["mått"][m]) for n in names]
+        print(f"{m:<12}" + "".join(f"{c:>{width}}" for c in cells))
+
+    forms = list(results_by_system[names[0]]["per_form"])
+    print("\nPer form: träffsäkerhet (antal tokens)")
+    print(f"{'Form':<12}" + "".join(f"{n:>{width}}" for n in names))
+    for f in forms:
+        cells = [fmt(results_by_system[n]["per_form"][f]) for n in names]
+        print(f"{f:<12}" + "".join(f"{c:>{width}}" for c in cells))
+
+def sanity_checks(gold_sentences, lexicon):
+    """
+    Tre kontroller av att evalueringen själv räknar rätt (spår 2:s 'klart när'):
+    1. Ett system som returnerar facit får 100 % på alla mått.
+    2. Ett system som returnerar indata får exakt andelen ord som saknar prickar.
+    3. Tvetydiga + otvetydiga + okända = totalt.
+    """
+    answers = {}  # mening utan prickar -> facit, så att låtsassystemet kan "fuska"
+    for gold in gold_sentences:
+        answers[tuple(strip(w) for w in gold)] = gold
+
+    class Oracle:
+        name = "facit"
+        def restore(self, tokens):
+            return list(answers[tuple(tokens)])
+
+    class Identity:
+        name = "indata"
+        def restore(self, tokens):
+            return list(tokens)
+
+    r = evaluate(Oracle(), gold_sentences, lexicon)["mått"]
+    assert all(right == n for right, n in r.values()), "facit får inte 100 %"
+
+    r = evaluate(Identity(), gold_sentences, lexicon)["mått"]
+    words = [w for s in gold_sentences for w in s]
+    no_dots = sum(w == strip(w) for w in words)
+    assert r["totalt"] == (no_dots, len(words)), "indata ger fel andel"
+
+    n = r["totalt"][1]
+    assert r["tvetydiga"][1] + r["otvetydiga"][1] + r["okända"][1] == n, "summan stämmer inte"
+    print("Kontrollerna gick igenom.")
 
 
 def main():
@@ -52,6 +155,8 @@ def main():
     train = read_sentences(args.train)
     gold = read_sentences(args.eval)
     lexicon = build_lexicon(train)
+    sanity_checks(gold, lexicon)
+
 
     results = {}
     for system in [Baseline(), WordHMM(), LogRegRestorer()]:
