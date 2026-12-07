@@ -20,6 +20,7 @@ evaluate.py och demo.py kan behandla dem likadant:
 """
 
 import pickle
+import os
 
 STRIP_TABLE = str.maketrans("åäöÅÄÖ", "aaoAAO")
 
@@ -44,6 +45,7 @@ def write_sentences(sentences, path):
 
 def save(obj, path):
     """Sparar ett tränat system till fil, så att demon kan ladda det utan att träna om."""
+    os.makedirs(os.path.dirname(path), exist_ok=True)   # skapa mappen om den saknas
     with open(path, "wb") as f:
         pickle.dump(obj, f)
 
