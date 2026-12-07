@@ -37,8 +37,8 @@ PAD = "<pad>"                 # ersätter grannord som ligger utanför meningen
 class LogRegRestorer:
     name = "Metod 2 (log. regression)"
 
-    def __init__(self, C=1.0):
-        self.C = C            # regularisering: litet C ger en försiktigare modell
+    def __init__(self, C=10.0):
+        self.C = C            # regularisering; 10 valt på utvecklingsdatan (se results/tuning_dev.txt)
 
     def fit(self, sentences):
         """

@@ -1,0 +1,7 @@
+Metod 2, C=0.1: tvetydiga 96.49 %
+Metod 2, C=1.0: tvetydiga 96.78 %
+Metod 2, C=10.0: tvetydiga 96.88 %
+Metod 2, C=100.0: tvetydiga 96.90 %
+Metod 1, lambda=(0.9, 0.09, 0.01): tvetydiga 97.75 %
+Metod 1, lambda=(0.7, 0.29, 0.01): tvetydiga 97.72 %
+Metod 1, lambda=(0.99, 0.009, 0.001): tvetydiga 97.73 %
