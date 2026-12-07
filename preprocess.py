@@ -31,7 +31,7 @@ from datasets import load_dataset
 from common import write_sentences
 
 SEED = 1418                  # gör urval och uppdelning reproducerbara
-TARGET_WORDS = 1_000_000     # ungefärlig textmängd att samla, räknat i ord
+TARGET_WORDS = 5_000_000     # ungefärlig textmängd att samla, räknat i ord
 MIN_WORDS = 300              # kortare artiklar kastas (ofta botgenererade)
 
 # Rubriker som inleder artikelns slutdel med länklistor; allt från dem klipps bort
