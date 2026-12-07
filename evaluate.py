@@ -84,9 +84,11 @@ MEASURES = ["tvetydiga", "okända", "berörda", "totalt", "otvetydiga"]
 SHOWN = ["tvetydiga", "okända", "berörda", "totalt"]
 
 def top_ambiguous_forms(lexicon, n=10):
-    """De n vanligaste tvetydiga formerna, räknat i träningsdatan via lexikonet."""
+    """De n tvetydiga ord där baslinjen gör flest fel i träningsdatan. Samma urval som
+    metod 2, så att tabellen visar de ord där systemen faktiskt skiljer sig åt."""
     ambiguous = [form for form in lexicon if is_ambiguous(lexicon, form)]
-    ambiguous.sort(key=lambda form: sum(lexicon[form].values()), reverse=True)
+    ambiguous.sort(key=lambda form: sum(lexicon[form].values()) - max(lexicon[form].values()),
+                   reverse=True)
     return ambiguous[:n]
 
 def fmt(pair):
@@ -119,14 +121,15 @@ def sanity_checks(gold_sentences, lexicon):
     2. Ett system som returnerar indata får exakt andelen ord som saknar prickar.
     3. Tvetydiga + otvetydiga + okända = totalt.
     """
-    answers = {}  # mening utan prickar -> facit, så att låtsassystemet kan "fuska"
-    for gold in gold_sentences:
-        answers[tuple(strip(w) for w in gold)] = gold
-
     class Oracle:
+        """Låtsassystem som returnerar facit, mening för mening i samma ordning som evaluate
+        går igenom dem. Uppslag på meningen utan prickar fungerar inte, eftersom olika
+        meningar kan bli identiska när prickarna tas bort."""
         name = "facit"
+        def __init__(self):
+            self.remaining = iter(gold_sentences)
         def restore(self, tokens):
-            return list(answers[tuple(tokens)])
+            return list(next(self.remaining))
 
     class Identity:
         name = "indata"
