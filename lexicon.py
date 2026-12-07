@@ -57,8 +57,20 @@ def statistics(lexicon, sentences):
     Skriver ut statistik för en datamängd: antal tokens och typer, andel tokens som
     innehåller a eller o, andel tvetydiga tokens och andel okända tokens.
     """
-    # TODO
-    raise NotImplementedError
+    tokens = [word for sentence in sentences for word in sentence]
+    stripped_tokens = [strip(word) for word in tokens]
+    n_tokens = len(tokens)
+
+    # Berörda: ord som kan ha förlorat prickar, dvs. innehåller a eller o utan prickar
+    n_affected = sum(1 for s in stripped_tokens if "a" in s or "o" in s)
+    n_ambiguous = sum(1 for s in stripped_tokens if is_ambiguous(lexicon, s))
+    n_unknown = sum(1 for s in stripped_tokens if s not in lexicon)
+
+    print(f"Meningar: {len(sentences)}")
+    print(f"Tokens: {n_tokens}, typer: {len(set(tokens))}")
+    print(f"Berörda (a/o):  {n_affected / n_tokens:.1%}")
+    print(f"Tvetydiga:      {n_ambiguous / n_tokens:.1%}")
+    print(f"Okända:         {n_unknown / n_tokens:.1%}")
 
 
 def main():
