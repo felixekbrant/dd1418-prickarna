@@ -8,16 +8,14 @@ med en artikel per rad (fältet "text").
 Urval och filter:
 - Artiklar dras slumpmässigt med fast seed tills vi har cirka TARGET_WORDS ord.
   Artiklarna ligger sorterade i datamängden, så de första N vore inget representativt urval.
-- Artiklar kortare än MIN_WORDS ord kastas. Svenska Wikipedia innehåller många botgenererade
-  mallartiklar som upprepar samma meningar och annars skulle snedvrida resultaten.
-- Allt från rubrikerna Se även, Referenser, Källor, Noter och Externa länkar klipps bort (mest listor).
+- Artiklar kortare än MIN_WORDS ord kastas.
+- Allt från rubrikerna Se även, Referenser, Källor, Noter och Externa länkar klipps bort.
 
 Uppdelning: per artikel i 80 % träning, 10 % utveckling och 10 % test. Uppdelningen görs
-per artikel och inte per mening, så att text från samma artikel aldrig hamnar i både
-träning och test.
+per artikel.
 
 Facit skapas automatiskt: originaltexten innehåller prickarna, och systemen får se
-samma text med prickarna borttagna (common.strip).
+samma text med prickarna borttagna.
 
 Kör:  python preprocess.py --outdir data
 """

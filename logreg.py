@@ -3,21 +3,13 @@ Metod 2: logistisk regression för de tvetydiga ord där baslinjen gör flest fe
 
 För vart och ett av de N_FORMS tvetydiga ord där baslinjen gör flest fel (t.ex. ar, for, har)
 tränas en egen klassificerare som väljer bland ordets kandidater utifrån orden runt omkring.
-Till skillnad från HMM:en i metod 1, som bara ser föregående ord, ser klassificeraren
-kontext åt båda hållen. Alla andra ord får baslinjens svar.
 
 Urval av ord: ett ord rangordnas efter hur många fel baslinjen gör på det i träningsdatan,
-alltså alla förekomster minus den vanligaste formens. Att i stället välja de vanligaste
-tvetydiga orden fungerar sämre, eftersom ord som att/ätt och om/öm är vanliga men nästan
-aldrig fel, så där har kontext inget att tillföra.
+alltså alla förekomster minus den vanligaste formens.
 
-Features: orden på positionerna -2, -1, +1 och +2 som en dict per förekomst, t.ex.
-    {"-1=jag": 1, "+1=en": 1, "+2=hund": 1, "-2=<pad>": 1}
-omvandlad till en gles vektor med DictVectorizer. Kontextorden tas utan prickar, eftersom
-indata saknar prickar även när systemet används. Annars skulle facit läcka in i träningen.
+Features: orden på positionerna -2, -1, +1 och +2 som en dict per förekomst.
 
-Implementation: LogisticRegression och DictVectorizer från scikit-learn. Klassificeraren
-hanterar två eller tre kandidater direkt. Regulariseringen (parametern C) ställs in på
+Implementation: LogisticRegression och DictVectorizer från scikit-learn. Regulariseringen (parametern C) ställs in på
 utvecklingsdatan.
 """
 

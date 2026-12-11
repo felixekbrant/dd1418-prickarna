@@ -4,10 +4,7 @@ Kandidatlexikon: för varje ord utan prickar, vilka ord med prickar det kan vara
     lexicon["har"] == Counter({"har": n1, "här": n2, "hår": n3})
 
 Lexikonet byggs enbart från träningsdatan. Alla tre systemen väljer bland kandidaterna i
-lexikonet; de kan aldrig föreslå ett ord som inte finns där.
-
-- Tvetydigt ord: minst två kandidater (t.ex. har -> har/här/hår, for -> for/för).
-- Okänt ord: saknas i lexikonet. Det lämnas oförändrat av alla system.
+lexikonet.
 
 Kör:  python lexicon.py --train data/train.txt --test data/test.txt
 """

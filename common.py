@@ -1,22 +1,5 @@
 """
 Gemensamma funktioner som används av alla delar av programmet.
-
-Dataformat
-----------
-Alla datafiler (data/train.txt, data/dev.txt, data/test.txt och data/toy.txt) har samma format:
-en mening per rad, tokens separerade med ett mellanslag, allt i gemener. Texten innehåller
-prickar och ringar (å, ä, ö) och fungerar därför som facit.
-
-    jag har inte varit här på länge .
-
-Gränssnitt för systemen
------------------------
-Alla tre systemen (baseline.py, word_hmm.py, logreg.py) har samma två metoder, så att
-evaluate.py och demo.py kan behandla dem likadant:
-
-    fit(sentences)    tränar på en lista av meningar med prickar, list[list[str]]
-    restore(tokens)   tar en mening utan prickar, list[str], och returnerar samma mening
-                      med återställda prickar. Utdata har alltid samma längd som indata.
 """
 
 import pickle

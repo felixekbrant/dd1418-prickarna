@@ -4,7 +4,7 @@ Ord som ett system har ändrat markeras.
 
 Systemen tränas i förväg och laddas från models/, så demon startar utan att träna.
 
-Kör:  python demo.py
+Kör python demo.py
 """
 
 from common import load, strip

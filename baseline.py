@@ -1,8 +1,5 @@
 """
 Baslinje: väljer alltid den vanligaste kandidaten för varje ord, oberoende av sammanhanget.
-
-Baslinjen visar hur långt man kommer utan kontext. Skillnaden mellan baslinjen och de två
-metoderna är alltså det som kontexten bidrar med. Okända ord lämnas oförändrade.
 """
 
 from lexicon import build_lexicon, candidates
