@@ -20,7 +20,7 @@ def read_sentences(path):
 
 
 def write_sentences(sentences, path):
-    """Skriver en lista av meningar i dataformatet ovan."""
+    """Skriver meningar till fil, en mening per rad med tokens åtskilda av mellanslag."""
     with open(path, "w", encoding="utf-8") as f:
         for s in sentences:
             f.write(" ".join(s) + "\n")

@@ -14,7 +14,7 @@ from lexicon import build_lexicon, candidates
 
 START = "<s>"
 END = "</s>"
-EPS = 1e-6   # sannolikhet för en helt osedd övergång, så att log aldrig blir -inf
+EPS = 1e-6   # konstanten i interpolationen; termen blir l3 * EPS, så att log aldrig blir -inf
 
 
 class WordHMM:

@@ -1,7 +1,7 @@
 """
 Metod 2: logistisk regression för de tvetydiga ord där baslinjen gör flest fel.
 
-För vart och ett av de N_FORMS tvetydiga ord där baslinjen gör flest fel (t.ex. ar, for, har)
+För vart och ett av de N_FORMS tvetydiga ord där baslinjen gör flest fel
 tränas en egen klassificerare som väljer bland ordets kandidater utifrån orden runt omkring.
 
 Urval av ord: ett ord rangordnas efter hur många fel baslinjen gör på det i träningsdatan,

@@ -112,7 +112,7 @@ def print_results(results_by_system):
 
 def sanity_checks(gold_sentences, lexicon):
     """
-    Tre kontroller av att evalueringen själv räknar rätt (spår 2:s 'klart när'):
+    Tre kontroller av att evalueringen själv räknar rätt:
     1. Ett system som returnerar facit får 100 % på alla mått.
     2. Ett system som returnerar indata får exakt andelen ord som saknar prickar.
     3. Tvetydiga + otvetydiga + okända = totalt.
