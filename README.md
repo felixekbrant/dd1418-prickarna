@@ -14,7 +14,9 @@ pip install -r requirements.txt
 ## Data
 
 Svenska Wikipedia från Hugging Face: `wikimedia/wikipedia`, delmängd `20231101.sv`.
-Urval, filter och seed: se `preprocess.py`. Datan laddas inte upp eftersom den går att hämta.
+Urval, filter och seed (1418) finns i
+`preprocess.py`, så uppdelningen i tränings-, utvecklings- och testdata blir densamma vid
+varje körning. 
 
 ```
 python preprocess.py --outdir data
@@ -23,21 +25,30 @@ python preprocess.py --outdir data
 ## Körning
 
 ```
-python evaluate.py --train data/train.txt --eval data/dev.txt    # under arbetet
-python evaluate.py --train data/train.txt --eval data/test.txt   # en gång, när alla system är färdiga
-python demo.py
+python tune.py                                                   # ställer in λ och C på utvecklingsdatan
+python evaluate.py --train data/train.txt --eval data/dev.txt    # utvärdering på utvecklingsdatan
+python evaluate.py --train data/train.txt --eval data/test.txt   # testdatan, kördes en gång
+python train_models.py                                           # tränar och sparar modellerna till demon
+python demo.py                                                   # interaktiv demo
 ```
+
+## Resultat
+
+`results/tuning_dev.txt` innehåller parameterinställningen och `results/test.txt` testkörningen
+som rapporten bygger på.
 
 ## Filer
 
 | Fil | Innehåll |
 | --- | --- |
-| `common.py` | Dataformat, gemensamt gränssnitt för systemen och hjälpfunktioner (`strip`, läsa och skriva data) |
+| `common.py` | Dataformat, gemensamt gränssnitt för systemen och hjälpfunktioner |
 | `preprocess.py` | Korpus till `data/train.txt`, `dev.txt`, `test.txt` |
 | `lexicon.py` | Kandidatlexikon och statistik |
 | `baseline.py` | Baslinje |
 | `word_hmm.py` | Metod 1: HMM med Viterbi |
-| `logreg.py` | Metod 2: logistisk regression (scikit-learn) |
-| `evaluate.py` | Evaluering av alla system |
+| `logreg.py` | Metod 2: logistisk regression  |
+| `tune.py` | Inställning av λ och C på utvecklingsdatan |
+| `evaluate.py` | Utvärdering av alla system, med kontroller av utvärderingskoden |
+| `train_models.py` | Tränar och sparar modellerna som demon använder |
 | `demo.py` | Interaktiv demo |
 | `data/toy.txt` | Liten testfil för utveckling |
